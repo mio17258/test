@@ -1,0 +1,145 @@
+\<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>青森県立木造高等学校</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fontsの読み込み（明朝体 Noto Serif JP に統一） -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&family=Plus+Jakarta+Sans:wght@500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- 1. オープニング動画エリア -->
+    <div class="video-hero">
+        <video src="https://zencdn.net" loop muted autoplay playsinline></video>
+        <div class="video-overlay"></div>
+        <div class="video-content">
+            <span class="motto-en">AOMORI PREFECTURAL KIZUKURI HIGH SCHOOL</span>
+            <h2>誠實 ・ 勤勉 ・ 親切</h2>
+            <p>豊かな自然と伝統に育まれる、確かな未来へ。</p>
+            <div class="scroll-down-hint">SCROLL DOWN</div>
+        </div>
+    </div>
+
+    <!-- スティッキー固定用のラッパー -->
+    <div class="sticky-nav-wrapper">
+        <!-- 2. トップバー（学校名とロゴエリア） -->
+        <header class="main-header">
+            <div class="header-container">
+                <div class="logo-area">
+                    <span class="school-tag">青森県立</span>
+                    <h1 class="school-name">木造高等学校</h1>
+                </div>
+            </div>
+        </header>
+
+        <!-- 3. ミニマルな横並びメニュー -->
+        <nav class="global-navigation">
+            <div class="nav-container">
+                <ul>
+                    <li class="active"><a href="index.html">ホーム</a></li>
+                    <li><a href="about.html">学校概要・公開情報</a></li>
+                    <li><a href="students.html">在校生・保護者</a></li>
+                    <li><a href="new-students.html">新入生・入学希望者</a></li>
+                    <li><a href="graduates.html">卒業生の方</a></li>
+                    <li><a href="blog.html">ブログ・ギャラリー</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <!-- 4. メインレイアウト -->
+    <div class="container">
+        
+        <!-- 中央メイン：お知らせコンテンツ -->
+        <main class="school-info">
+            <div class="page-title-area">
+                <span class="sub-title">INFORMATION</span>
+                <h2 class="page-title">大切なお知らせ</h2>
+            </div>
+
+            <!-- 新入生・入学希望者向けの特設案内カード -->
+            <article class="info-card" id="for-new-students" style="border-left: 4px solid #3a7d71;">
+                <div class="card-meta">
+                    <span class="category-badge tag-green">新入生・受検生の方へ</span>
+                </div>
+                <h3 class="card-heading">木高で、きみの可能性を広げよう</h3>
+                <p class="intro-text">
+                    総合学科ならではの多様な学びと、活発な部活動があなたを待っています。
+                    高校生活を全力で楽しむための情報を集めました。
+                </p>
+                <div class="link-action-area" style="display: flex; gap: 12px; flex-wrap: wrap;">
+                    <a href="clubs.html" class="minimal-pdf-link" style="background-color: #f4faf9;">
+                        <span class="pdf-icon">🏆</span>活気あふれる部活動紹介をみる
+                    </a>
+                    <a href="new-students.html" class="minimal-pdf-link">
+                        <span class="pdf-icon">📖</span>入学者選抜・募集要項について
+                    </a>
+                </div>
+            </article>
+            
+            <!-- 電話対応についてのカード -->
+            <article class="info-card">
+                <div class="card-meta">
+                    <span class="category-badge tag-green">窓口案内</span>
+                </div>
+                <h3 class="card-heading">本校における勤務時間外の電話対応について</h3>
+                <p class="intro-text">青森県教育委員会の通知に基づき、本校の電話対応を以下の通りとしております。生徒の健全な育成と教職員の働き方改革へのご理解・ご協力をお願いいたします。</p>
+                
+                <div class="time-display-box">
+                    <span class="time-label">平日 電話対応時間</span>
+                    <div class="time-number">08:00 <span class="time-wave">/</span> 17:15</div>
+                    <span class="time-sub-note">※教職員の勤務時間は 8:15～16:45 です</span>
+                </div>
+
+                <div class="alert-text-box">
+                    <h4>土日祝日・学校閉庁日・年末年始（12/29～1/3）</h4>
+                    <p>上記休業日は終日対応を行っておりません。あらかじめご了承ください。</p>
+                </div>
+
+                <div class="link-action-area">
+                    <a href="R61224改.pdf" class="minimal-pdf-link" target="_blank">
+                        <span class="pdf-icon">📎</span>県立学校への連絡方法が変わります (PDF)
+                    </a>
+                </div>
+            </article>
+
+            <!-- 生徒の送迎についてのカード -->
+            <article class="info-card tag-alert-border">
+                <div class="card-meta">
+                    <span class="category-badge tag-terracotta">重要なお願い</span>
+                </div>
+                <h3 class="card-heading">生徒の送迎に関する禁止事項とご協力</h3>
+                
+                <div class="danger-highlight-box">
+                    <p class="danger-title">団地側付近（裏口付近）での乗降は禁止です</p>
+                    <p class="danger-desc">近鄰住民の皆様への配慮、および生徒の登下校時の安全確保のため、裏口付近での車の乗り降りは固くお断りしております。保護者の皆様のご協力をお願いいたします。</p>
+                </div>
+
+                <div class="link-action-area">
+                    <a href="生徒の送迎について.pdf" class="minimal-pdf-link color-terracotta" target="_blank">
+                        <span class="pdf-icon">📎</span>生徒の送迎についての詳細資料 (PDF)
+                    </a>
+                </div>
+            </article>
+        </main>
+
+        <!-- 下部のサイドリンク（不要なボタンを削除） -->
+        <aside class="side-navigation">
+            <div class="quick-link-grid">
+                <a href="clubs.html" class="grid-link-item" style="border: 1px solid #3a7d71; background-color: #f4faf9; color: #3a7d71; font-weight: 700;"><span>🏆</span>部活動紹介</a>
+                <a href="about.html#history-section" class="grid-link-item"><span>🏫</span>学校の沿革</a>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- 5. フッター -->
+    <footer class="main-footer">
+        <p class="footer-copy">&copy; 2026 青森県立木造高等学校</p>
+    </footer>
+</body>
+</html>

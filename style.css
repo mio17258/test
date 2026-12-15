@@ -1,0 +1,536 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    /* 縦書きや和の美しさを引き立てる明朝体メインのフォント設定 */
+    font-family: 'Noto Serif JP', 'Georgia', serif;
+    line-height: 1.8;
+    color: #1c1c1c; /* 墨色 */
+    background-color: #f7f5f0; /* 鳥の子色（ほんのり温かみのある和紙のような白） */
+    -webkit-font-smoothing: antialiased;
+}
+
+/* --- 1. ビデオヒーロー：京都の静寂を感じる佇まい --- */
+.video-hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #0d1410; /* 深い竹林の黒緑 */
+}
+.video-hero video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    opacity: 0.5; /* 映像をあえて薄くして厳かに */
+}
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+}
+.video-content {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: #ffffff;
+    width: 80%;
+    max-width: 800px;
+    text-align: left;
+}
+/* ここで逆にちょける：キャッチコピーを大胆に「縦書き」にして圧倒的京都感を演出 */
+.video-content h2 {
+    font-size: 3.2rem;
+    font-weight: 700;
+    letter-spacing: 0.3em;
+    margin-bottom: 24px;
+    line-height: 1.5;
+    writing-mode: vertical-rl; /* 縦書きマジック */
+    text-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    border-left: 1px solid rgba(255,255,255,0.4);
+    padding-left: 20px;
+}
+.video-content .motto-en {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.25em;
+    color: #d4b26f; /* 上品な金茶色 */
+    display: block;
+    margin-top: 20px;
+}
+.video-content p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    font-weight: 300;
+    letter-spacing: 0.15em;
+}
+.scroll-down-hint {
+    margin-top: 40px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    color: #d4b26f;
+    animation: fadeNudge 2.5s infinite ease-in-out;
+}
+@keyframes fadeNudge {
+    0%, 100% { transform: translateY(0); opacity: 0.4; }
+    50% { transform: translateY(6px); opacity: 1; }
+}
+
+/* --- 2. 固定用ラッパー ＆ 漆黒のヘッダー --- */
+.sticky-nav-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+.main-header {
+    background-color: #121a16; /* 漆黒に近い深緑 */
+    padding: 20px 0 10px 0;
+}
+.header-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+.school-tag {
+    font-size: 0.7rem;
+    color: #d4b26f; /* 金茶 */
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    display: block;
+}
+.school-name {
+    font-size: 1.4rem;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+/* --- 3. ナビゲーション：京の小路を模した佇まい --- */
+.global-navigation {
+    background-color: #121a16;
+    border-bottom: 1px solid #d4b26f; /* 繊細な金の境界線 */
+}
+.nav-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+.global-navigation ul {
+    display: flex;
+    list-style: none;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+.global-navigation ul::-webkit-scrollbar {
+    display: none;
+}
+.global-navigation li {
+    flex: 1;
+    text-align: center;
+}
+.global-navigation li a {
+    display: block;
+    color: #a3b0a9;
+    text-decoration: none;
+    padding: 16px 10px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+/* ホバーすると白に変わり、ほんのり浮き上がる */
+.global-navigation li a:hover,
+.global-navigation li.active a {
+    color: #ffffff;
+    background-color: rgba(212, 178, 111, 0.15); /* 金色の薄い座布団 */
+}
+
+/* --- 4. メインコンテナ --- */
+.container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.school-info {
+    width: 100%;
+}
+.page-title-area {
+    margin-bottom: 35px;
+    text-align: center; /* あえて中央寄せで凛とした表情に */
+}
+.sub-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.75rem;
+    color: #d4b26f;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    display: block;
+    margin-bottom: 6px;
+}
+.page-title {
+    font-size: 1.6rem;
+    color: #121a16;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+/* --- 5. 文様カード：障子や畳を思わせる、美しき和のカード --- */
+.info-card {
+    background: #ffffff;
+    border-radius: 4px; /* 丸みは極小、スマートに */
+    padding: 40px;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 25px rgba(18, 26, 22, 0.03);
+    border: 1px solid #e3dec3; /* 薄い木肌のような色 */
+    position: relative;
+}
+/* 左側に、京都の宿のような細い緑のアクセント線を忍ばせる */
+.info-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 3px;
+    height: 100%;
+    background-color: #2b4f37; /* 深緑 */
+}
+.card-meta {
+    margin-bottom: 16px;
+}
+.category-badge {
+    display: inline-block;
+    padding: 2px 12px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    border-radius: 2px;
+}
+.tag-green { background-color: #e8efe9; color: #2b4f37; }
+.tag-terracotta { background-color: #fbeee9; color: #a93c29; } /* 臙脂（えんじ）色 */
+
+.card-heading {
+    font-size: 1.35rem;
+    color: #121a16;
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 1.5;
+}
+.intro-text {
+    color: #4a544e;
+    font-size: 0.92rem;
+    margin-bottom: 24px;
+}
+
+/* 電話対応：お茶室の床の間のような床デザイン */
+.time-display-box {
+    background-color: #fbfbf9;
+    border-top: 1px solid #d4b26f;
+    border-bottom: 1px solid #d4b26f;
+    padding: 25px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+.time-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #2b4f37;
+    display: block;
+    margin-bottom: 6px;
+    letter-spacing: 0.1em;
+}
+.time-number {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 500;
+    color: #121a16;
+    letter-spacing: 0.05em;
+}
+.time-wave {
+    color: #d4b26f;
+}
+.time-sub-note {
+    font-size: 0.8rem;
+    color: #707a74;
+    display: block;
+    margin-top: 6px;
+}
+.alert-text-box {
+    border-top: 1px dashed #e3dec3;
+    padding-top: 20px;
+    margin-bottom: 24px;
+}
+.alert-text-box h4 {
+    font-size: 0.9rem;
+    color: #a93c29;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+.alert-text-box p {
+    font-size: 0.88rem;
+    color: #4a544e;
+}
+
+/* 重要なお願い：臙脂色の警告 */
+.tag-alert-border::before {
+    background-color: #a93c29; /* 左の線を臙脂色に */
+}
+.danger-highlight-box {
+    background-color: #fff8f7;
+    border: 1px solid #f2dad5;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+.danger-title {
+    font-weight: 700;
+    color: #a93c29;
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+.danger-desc {
+    font-size: 0.88rem;
+    color: #61504d;
+    line-height: 1.6;
+}
+
+/* リンクボタン：透かし文字のような美しい引き戸デザイン */
+.link-action-area {
+    margin-top: 20px;
+}
+.minimal-pdf-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #121a16;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+    background-color: transparent;
+    border: 1px solid #121a16;
+    padding: 12px 24px;
+    border-radius: 0px;
+    position: relative;
+    transition: all 0.4s;
+    z-index: 1;
+}
+/* ホバーすると、暖簾（のれん）をくぐるように背景がすっと染まる */
+.minimal-pdf-link::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background-color: #121a16;
+    transition: all 0.3s;
+    z-index: -1;
+}
+.minimal-pdf-link:hover {
+    color: #ffffff;
+}
+.minimal-pdf-link:hover::after {
+    width: 100%;
+}
+.color-terracotta {
+    color: #a93c29;
+    border-color: #a93c29;
+}
+.color-terracotta::after {
+    background-color: #a93c29;
+}
+
+/* --- 6. about.html 用の引っ越しスタイル --- */
+.about-principal-text {
+    line-height: 1.9;
+    color: #333333;
+}
+.about-principal-sign {
+    text-align: right;
+    font-weight: 700;
+    margin-top: 1.5rem;
+    color: #121a16;
+}
+.about-concept-box {
+    border-left: 2px solid #d4b26f;
+    padding-left: 15px;
+    margin-bottom: 24px;
+}
+.about-concept-box p {
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+.about-concept-box p:last-child {
+    margin-bottom: 0;
+}
+.about-features-box {
+    background-color: #fffbf5;
+    border: 1px solid #e3dec3;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+.about-features-title {
+    font-weight: 700;
+    color: #2b4f37;
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+/* --- 7. 部活動紹介ページ（clubs.html）専用の和風追加スタイル --- */
+.club-section {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.section-badge-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #e3dec3;
+    padding-bottom: 10px;
+}
+.badge-num {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    background-color: #2b4f37; /* 深緑 */
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 2px;
+}
+.section-badge-title h3 {
+    font-size: 1.25rem;
+    color: #121a16;
+    font-weight: 700;
+}
+
+/* 画像が画面外へ行かないよう、グリッドで綺麗に並べる */
+.club-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+/* 各部活のカード：お札や和製パッケージのような佇まい */
+.club-card {
+    display: block;
+    background: #ffffff;
+    border-radius: 2px;
+    overflow: hidden; /* 画像のはみ出しをここでカット */
+    border: 1px solid #e3dec3; /* 薄い木肌色 */
+    box-shadow: 0 4px 15px rgba(18, 26, 22, 0.02);
+    text-decoration: none;
+    position: relative;
+    transition: all 0.3s;
+}
+.club-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(43, 79, 55, 0.1);
+    border-color: #2b4f37;
+}
+
+/* 画像ラッパーで高さをガチっと固定 */
+.club-image-wrapper {
+    width: 100%;
+    height: 140px;
+    overflow: hidden;
+    background-color: #f7f5f0;
+}
+
+/* 画像本体：coverをかけることで、どんな比率の写真でも枠内にぴったりトリミング */
+.club-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: transform 0.4s;
+}
+.club-card:hover .club-img {
+    transform: scale(1.05);
+}
+
+/* 部活アイコン（絵文字） */
+.club-icon {
+    position: absolute;
+    top: 120px;
+    right: 12px;
+    font-size: 1.2rem;
+    background: #ffffff;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid #e3dec3;
+    z-index: 2;
+}
+    * 部活動名 */
+    .club-name {
+        padding: 16px 12px;
+        font-size: 0.95rem;
+        font-weight: 700;
+        color: #121a16;
+    }
+    .club-gender {
+        display: block;
+        font-size: 0.8rem;
+        color: #4a544e;
+        font-weight: 500;
+        margin-top: 4px;
+    }
+    /* 下部メニューのクイックリンク用スタイルを補足 */
+    .quick-link-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 12px;
+    }
+    .grid-link-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        background: #ffffff;
+        border: 1px solid #e3dec3;
+        padding: 14px;
+        font-size: 0.85rem;
+        color: #121a16;
+        font-weight: 700;
+        text-decoration: none;
+        transition: all 0.3s;
+    }
+    .grid-link-item:hover {
+        background-color: #121a16;
+        color: #ffffff;
+        border-color: #121a16;
+    }
+
+
+    /* --- 8.
+     フッター --- */
+    .main-footer {
+            background-color: #121a16;
+        padding: 30px;
+        text-align: center;
+        margin-top: 80px;
+    }
+    .footer-copy {
+        color: #a3b0a9;
+        font-size: 0.8rem;}
+
+      

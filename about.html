@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学校概要・公開情報 | 青森県立木造高等学校</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        .school-song-meta {
+            margin-bottom: 20px;
+            color: #617370;
+            font-size: 0.9rem;
+        }
+        .school-song-meta span {
+            margin-right: 15px;
+        }
+        .song-box {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 20px;
+        }
+        @media (max-width: 768px) {
+            .song-box {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+        }
+        .song-stanza {
+            background-color: #f7f9f8;
+            padding: 24px;
+            border-radius: 8px;
+            border-left: 4px solid #3a7d71;
+        }
+        .song-stanza h4 {
+            color: #3a7d71;
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+        .song-text {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            color: #2c3e3b;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sticky-nav-wrapper">
+        <header class="main-header">
+            <div class="header-container">
+                <div class="logo-area">
+                    <span class="school-tag">青森県立</span>
+                    <h1 class="school-name">木造高等学校</h1>
+                </div>
+            </div>
+        </header>
+
+        <nav class="global-navigation">
+            <div class="nav-container">
+                <ul>
+                    <li><a href="index.html">ホーム</a></li>
+                    <li class="active"><a href="about.html">学校概要・公開情報</a></li>
+                    <li><a href="students.html">在校生・保護者</a></li>
+                    <li><a href="new-students.html">新入生・入学希望者</a></li>
+                    <li><a href="graduates.html">卒業生の方</a></li>
+                    <li><a href="blog.html">ブログ・ギャラリー</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div class="container">
+        <main class="school-info">
+            <div class="page-title-area">
+                <span class="sub-title">ABOUT US</span>
+                <h2 class="page-title">学校概要 ・ 学校紹介</h2>
+            </div>
+            
+            <!-- 校長挨拶 -->
+            <article class="info-card">
+                <div class="card-meta"><span class="category-badge tag-green">校長挨拶</span></div>
+                <h3 class="card-heading">確かな未来へ、あおもりを切り拓く人財を</h3>
+                <p class="intro-text about-principal-text">
+                    本校は明治35年に創設され、歴史と伝統のある学校です。「文武両道」をモットモに、学校・家庭・地域が一体となり、「社会に貢献でき、あおもりの未来を切り拓いていく人財の育成」に努めています。
+                </p>
+                <p class="about-principal-sign">校長 &nbsp; 三上 &nbsp; 保</p>
+            </article>
+
+            <!-- 木高の特色 -->
+            <article class="info-card">
+                <div class="card-meta"><span class="category-badge tag-green">木高の特色</span></div>
+                <h3 class="card-heading">歴史と伝統を引き継ぐ総合学科</h3>
+                <div class="about-concept-box">
+                    <p><strong>校訓：</strong>「誠實」「勤勉」「親切」な心をもち、協働和親を図る態度を養います。</p>
+                    <p><strong>校章（六華）：</strong>雪の結晶をモチーフに、理想と純潔のシンボルとして考案されました。</p>
+                </div>
+                <div class="about-features-box">
+                    <p class="about-features-title">文武両道の実践</p>
+                    <p class="about-features-desc">
+                        <strong>【文】総合学科の探究活動と進路：</strong><br>
+                        3年間の探究学習（産業社会と人間・4つの系列ゼミなど）を通じ、卒業生の約80%が上級学校へ進学、約20%が公務員や一般就職を達成しています。<br><br>
+                        <strong>【武】部活動と地域連携：</strong><br>
+                        陸上競技、硬式野球、柔道、競技かるた、JRC部などが全国・東北大会へ出場。つがる市「馬市まつり」への参加や、イオンモール柏内「木高Labo」での情報発信など地域に根ざした活動を行っています。
+                    </p>
+                </div>
+                <h4 class="about-event-heading">📅 主な学校行事</h4>
+                <div class="about-event-grid">
+                    <div><strong>5月：</strong> クロスカントリー大会</div>
+                    <div><strong>7月：</strong> 木高祭（文化祭）</div>
+                    <div><strong>10月：</strong> 総合競技大会</div>
+                    <div><strong>2月：</strong> スキー教室</div>
+                </div>
+            </article>
+
+            <!-- 4つの系列 -->
+            <article class="info-card">
+                <div class="card-meta"><span class="category-badge tag-green">総合学科の学び</span></div>
+                <h3 class="card-heading">可能性を広げる 4つの系列</h3>
+                <p class="intro-text">2年次から各自の興味・関心や将来の進路目標に合わせて、4つの系列に分かれて専門的に学びます。</p>
+                <div class="about-event-grid" style="grid-template-columns: repeat(2, 1fr); gap: 16px; background-color: transparent; padding: 0;">
+                    <div style="background-color: #ffffff; border: 1px solid #e1e7e5; padding: 20px; border-radius: 12px; margin-bottom: 0;">
+                        <h4 style="color: #3a7d71; font-weight: 700; margin-bottom: 6px; font-size: 0.95rem;">人文科学系列</h4>
+                        <p style="font-size: 0.85rem; color: #617370; line-height: 1.6;">大学・短大・専門学校や公務員を目指し、国語などの文系科目を深く学びます。</p>
+                    </div>
+                    <div style="background-color: #ffffff; border: 1px solid #e1e7e5; padding: 20px; border-radius: 12px; margin-bottom: 0;">
+                        <h4 style="color: #3a7d71; font-weight: 700; margin-bottom: 6px; font-size: 0.95rem;">自然科学系列</h4>
+                        <p style="font-size: 0.85rem; color: #617370; line-height: 1.6;">理数系の学びを深め、国公立・私立大学など上級学校への進学に対応します。</p>
+                    </div>
+                    <div style="background-color: #ffffff; border: 1px solid #e1e7e5; padding: 20px; border-radius: 12px; margin-bottom: 0;">
+                        <h4 style="color: #3a7d71; font-weight: 700; margin-bottom: 6px; font-size: 0.95rem;">流通ビジネス系列</h4>
+                        <p style="font-size: 0.85rem; color: #617370; line-height: 1.6;">商業・経済・流通など、ビジネスに関する専門的な知識と技術を専門的に学びます。</p>
+                    </div>
+                    <div style="background-color: #ffffff; border: 1px solid #e1e7e5; padding: 20px; border-radius: 12px; margin-bottom: 0;">
+                        <h4 style="color: #3a7d71; font-weight: 700; margin-bottom: 6px; font-size: 0.95rem;">情報システム系列</h4>
+                        <p style="font-size: 0.85rem; color: #617370; line-height: 1.6;">情報処理やコンピュータ技術など、IT・情報分野の専門性を高めます。</p>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 【100%正確な史実版】学校の沿革 -->
+            <article class="info-card" id="history-section">
+                <div class="card-meta"><span class="category-badge tag-green">学校の沿革</span></div>
+                <h3 class="card-heading">伝統を受け継ぎ、銀杏ケ丘に刻まれた歩み</h3>
+                <div class="history-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">明治35年 4月</div>
+                        <div class="timeline-content">青森県立第四中学校として創立。</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">明治42年 4月</div>
+                        <div class="timeline-content">青森県立弘前中学校木造分校となる。</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">大正 3年 3月</div>
+                        <div class="timeline-content">一度廃校となる。</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">昭和 2年 4月</div>
+                        <div class="timeline-content">地元の強い熱意により、旧四中跡地に「青森県立木造中学校」として見事に再興され開校。</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">昭和23年 4月</div>
+                        <div class="timeline-content">学制改革により「青森県立木造高等学校」と改称。</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">昭和25年 4月</div>
+                        <div class="timeline-content">男子校から全日制課程の「男女共学」を開始。</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">平成15年 4月</div>
+                        <div class="timeline-content">学科再編により「総合学科」を設置（※普通科・商業科は平成17年に完全に廃止）。</div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 【100%完全本物版】校歌 -->
+            <article class="info-card">
+                <div class="card-meta"><span class="category-badge tag-green">校歌</span></div>
+                <h3 class="card-heading">青森県立木造高等学校 校歌</h3>
+                <div class="school-song-meta">
+                    <span><strong>作詞：</strong> 横山 武夫</span>
+                    <span><strong>作曲：</strong> 木村 繁</span>
+                </div>
+                <div class="song-box">
+                    <div class="song-stanza">
+                        <h4>一、</h4>
+                        <p class="song-text">
+                            屏風なす山の　黒松樹林<br>
+                            国原まもり　茂りたくまし<br>
+                            われら知る　われら受け継ぐ<br>
+                            遠き日の　栄えをねがい<br>
+                            強くおおしく　たてし志を<br>
+                            大望ありき　荒野のなかに<br>
+                            誠実は光なりき　勤勉は力なりき
+                        </p>
+                    </div>
+                    <div class="song-stanza">
+                        <h4>ニ、</h4>
+                        <p class="song-text">
+                            天なるや仰ぐ　永遠の岩木嶺<br>
+                            地なるや由緒の　銀杏はたてり<br>
+                            高きに拠り　真理をもとめ<br>
+                            身をささげ　世の幸啓かん<br>
+                            生命のふるさと　銀杏ヶ丘よ<br>
+                            理想あたらし　わが津軽野に<br>
+                            誠実は光なれや　勤勉は力なれや<br>
